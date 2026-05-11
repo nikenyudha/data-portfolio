@@ -248,6 +248,7 @@
         margin-bottom: 1rem;
       }
 
+
       .project-card h3 {
         font-size: 1.3rem;
         margin-bottom: 0.8rem;
@@ -319,7 +320,7 @@
       <h1>Niken Larasati Winasih</h1>
       <p class="subtitle">
         Bachelor's degree in Statistics. Experienced in turning complex data
-        into actionable insights using Python, SQL, Machine Learning and
+        into actionable insights using Python, SQL, Machine Learning, Deep Learning and
         Tableau.
       </p>
 
@@ -337,12 +338,12 @@
           class="btn btn-ghost"
           >Email</a
         >
-        <a
+        <!--<a
           href="assets/Niken_Larasati_Winasih_CV.pdf"
           target="_blank"
           class="btn btn-ghost"
           >Download CV</a
-        >
+        >-->
         <a
           href="https://www.linkedin.com/in/niken-larasati-winasih/"
           target="_blank"
@@ -353,45 +354,45 @@
     </header>
 
     <section id="projects" class="projects">
-      <h1 class="section-title">Selected Projects</h1>
+      <h1 class="section-title">Projects</h1>
 
-      <div class="filter-container animate-load">
+      <!---- <div class="filter-container animate-load">
         <button class="filter-btn active" data-filter="all">
           All Projects
         </button>
         <button class="filter-btn" data-filter="streamlit">
-          Streamlit App
+          Streamlit Dashboard
         </button>
         <button class="filter-btn" data-filter="tableau">Tableau</button>
         <button class="filter-btn" data-filter="data-science">
           Data Science
         </button>
-      </div>
+      </div>-->
 
       <div class="project-grid">
-        <div class="project-card show" data-category="streamlit">
+        <div class="project-card show" data-category="data-science">
           <div class="card-image">
-            <img
-              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop"
-              alt="StatEase"
-            />
+            <img src="assets/1.jpg" />
           </div>
           <div class="card-content">
-            <span class="tag">Streamlit App</span>
-            <h3>📝 StatEase — Hypothesis Testing</h3>
+            <!--<span class="tag">Streamlit</span> <span class="tag">Pytorch</span>-->
+        
+            <h3>📝 Dana E-wallet Customer Sentiment and Topic Analysis</h3>
             <p>
-              StatEase is a Streamlit-based application designed to simplify
-              statistical hypothesis testing. Designed to help users perform
-              statistical hypothesis testing in a simple way.
+              Dana E-wallet Customer Sentiment and Topic Analysis: A Streamlit
+              dashboard that analyzes customer reviews of the Dana e-wallet
+              service. It uses natural language processing to determine overall
+              sentiment and identify key topics from user feedback, providing
+              insights for improving customer satisfaction.
             </p>
             <div class="links">
               <a
-                href="https://statease-hypothesis-testing-app.streamlit.app/"
+                href="https://dana-ewallet-sentiment-analysis.streamlit.app/"
                 target="_blank"
                 >Live App</a
               >
               <a
-                href="https://github.com/nikenyudha/hypothesis-testing-app"
+                href="https://github.com/nikenyudha/dana-sentiment-analysis"
                 target="_blank"
                 >GitHub</a
               >
@@ -399,39 +400,67 @@
           </div>
         </div>
 
-        <div class="project-card show" data-category="streamlit">
+        <div class="project-card show" data-category="data-science">
           <div class="card-image">
-            <img src="assets/cover-tadabbur.jpg" alt="Tadabbur" />
+            <img src="assets/6.jpg" />
           </div>
           <div class="card-content">
-            <span class="tag">Streamlit App</span>
-            <h3>Dreamy Tadabur</h3>
+            <!--<span class="tag">Data Science</span>-->
+            <h3>💰 Global Earthquake Real Time Tracker</h3>
             <p>
-              Predicting passenger survival probabilities using real-time
-              machine learning inputs.
+              Building a real-time tracker for global earthquakes, analyzing
+              seismic data to provide timely updates and insights into
+              earthquake patterns and impacts.
             </p>
             <div class="links">
               <a
-                href="https://predictive-titanic-app.streamlit.app/"
+                href="https://global-earthquake-tracker.streamlit.app/"
+                target="_blank"
+                >Live App</a
+              >
+              <a href="https://github.com/nikenyudha/earthquake" target="_blank"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card show" data-category="data-science">
+          <div class="card-image">
+            <img src="assets/7.jpg" alt="ML" />
+          </div>
+          <div class="card-content">
+            <!--<span class="tag">Data Science</span>-->
+            <h3>🍀Real-Time Weather ETL Pipeline (Python + Neon PostgreSQL)</h3>
+            <p>
+              Built an automated end-to-end ETL pipeline using Python and Neon
+              PostgreSQL Cloud to monitor real-time weather data across 5 major
+              cities. The pipeline runs without manual intervention and
+              maintains consistent data availability for downstream analysis and
+              reporting.
+            </p>
+            <div class="links">
+              <a
+                href="https://city-weather-dashboard.streamlit.app/"
                 target="_blank"
                 >Live App</a
               >
               <a
-                href="https://github.com/nikenyudha/titanic-survival-architect"
+                href="https://github.com/nikenyudha/weather-pipeline"
                 target="_blank"
                 >GitHub</a
               >
-              <a href="assets/record-titanic.mp4" target="_blank">Preview</a>
+              
             </div>
           </div>
         </div>
 
         <div class="project-card show" data-category="tableau">
           <div class="card-image">
-            <img src="assets/cover-sprocket.jpg" alt="Sprocket Central Co." />
+            <img src="assets/4.jpg" />
           </div>
           <div class="card-content">
-            <span class="tag">Tableau</span>
+            <!--<span class="tag">Tableau</span>-->
             <h3>🛒 Business Analytics Project: Sprocket Central Co.</h3>
             <p>
               Analyzed customer and transaction data for a bicycle company to
@@ -446,17 +475,21 @@
                 >View Dashboard</a
               >
 
-              <a href="assets/dasahboard-kpmg.png" target="_blank">Preview</a>
+              <a
+                href="https://github.com/nikenyudha/kpmg-sprocket-customer-analysis"
+                target="_blank"
+                >GitHub</a
+              >
             </div>
           </div>
         </div>
 
         <div class="project-card show" data-category="tableau">
           <div class="card-image">
-            <img src="assets/cover-airbnb.jpg" alt="Airbnb" />
+            <img src="assets/3.jpg" alt="Airbnb" />
           </div>
           <div class="card-content">
-            <span class="tag">Tableau</span>
+            <!--<span class="tag">Tableau</span>-->
             <h3>🚀 Airbnb NYC Market Analysis</h3>
             <p>
               Visualizing market trends and customer patterns in NYC through
@@ -468,49 +501,18 @@
                 target="_blank"
                 >View Dashboard</a
               >
-              <a href="assets/Dashboard -airbnb.png" target="_blank">Preview</a>
+              <!--<a href="assets/Dashboard -airbnb.png" target="_blank">Preview</a>-->
             </div>
           </div>
         </div>
 
-        <div class="project-card show" data-category="data-science">
-          <div class="card-image">
-            <img src="assets/cover-wether.jpg" alt="ML" />
-          </div>
-          <div class="card-content">
-            <span class="tag">Data Science</span>
-            <h3>🍀Real-Time Weather ETL Pipeline (Python + Neon PostgreSQL)</h3>
-            <p>
-              Built an automated end-to-end ETL pipeline using Python and Neon
-              PostgreSQL Cloud to monitor real-time weather data across 5 major
-              cities. The pipeline runs without manual intervention and
-              maintains consistent data availability for downstream analysis and
-              reporting.
-            </p>
-            <div class="links">
-              <a
-                href="https://github.com/nikenyudha/weather-pipeline"
-                target="_blank"
-                >GitHub</a
-              >
-              <a
-                href="https://city-weather-dashboard.streamlit.app/"
-                target="_blank"
-                >Live App</a
-              >
-            </div>
-          </div>
-        </div>
 
         <div class="project-card show" data-category="data-science">
           <div class="card-image">
-            <img
-              src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=800&auto=format&fit=crop"
-              alt="ML"
-            />
+            <img src="assets/2.jpg" />
           </div>
           <div class="card-content">
-            <span class="tag">Data Science</span>
+            <!--<span class="tag">Data Science</span>-->
             <h3>
               🤖 Titanic Survival Predictor: End-to-End Machine Learning Project
             </h3>
@@ -523,177 +525,23 @@
             </p>
             <div class="links">
               <a
-                href="https://github.com/nikenyudha/titanic-survival-architect/blob/main/titanic-analytics.ipynb"
-                target="_blank"
-                >GitHub</a
-              >
-              <a
                 href="https://predictive-titanic-app.streamlit.app/"
                 target="_blank"
                 >Live App</a
               >
-              <!--<a href="assets/record-titanic.mp4" target="_blank">Preview</a>-->
+              <a href="https://github.com/nikenyudha/titanic-survival-architect" target="_blank">GitHub</a>
             </div>
           </div>
         </div>
 
-        <div class="project-card show" data-category="data-science">
-          <div class="card-image">
-            <img src="assets/cover-churn.jpg" alt="Churn" />
-          </div>
-          <div class="card-content">
-            <span class="tag">Data Science</span>
-            <h3>💰 Telco-customer-churn Analysis</h3>
-            <p>
-              Analysis was conducted on the customer data of a
-              telecommunications company to predict whether customers will churn
-              or stay. After preprocessing, data exploration, and modeling using
-              various Machine Learning algorithms.
-            </p>
-            <div class="links">
-              <a
-                href="https://github.com/nikenyudha/telco-customer-churn-analysis"
-                target="_blank"
-                >GitHub</a
-              >
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card show" data-category="data-science">
-          <div class="card-image">
-            <img src="assets/cover-spocket2.jpg" alt="Kpmg" />
-          </div>
-          <div class="card-content">
-            <span class="tag">Data Science</span>
-            <h3>💰 KPMG sprocket customer Analysis</h3>
-            <p>
-              Analyze customer data of Sprocket Central Pty Ltd, a company that
-              sells bicycles and cycling accessories. The marketing team wants
-              to understand customer trends and behaviors in order to more
-              effectively target 1000 new customers and was processed using
-              Python (pandas, numpy, seaborn, matplotlib) and visualized using
-              Tableau.
-            </p>
-            <div class="links">
-              <a
-                href="https://github.com/nikenyudha/kpmg-sprocket-customer-analysis"
-                target="_blank"
-                >GitHub</a
-              >
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card show" data-category="streamlit">
-          <div class="card-image">
-            <img src="assets/gacha.jpg" alt="Gacha" />
-          </div>
-          <div class="card-content">
-            <span class="tag">Streamlit App</span>
-            <h3>🚢 Gacha Strategist App</h3>
-            <p>
-              Interactive web application built with Streamlit. It simplifies
-              the complex "Pity" and "Guarantee" mechanics of Love and
-              Deepspace, helping players (Hunters) make data-driven decisions on
-              whether to spend their Diamonds or save for future banners.
-            </p>
-            <div class="links">
-              <a
-                href="https://gacha-game-prediction.streamlit.app/"
-                target="_blank"
-                >Live App</a
-              >
-              <a
-                href="https://github.com/nikenyudha/Gacha-prediction"
-                target="_blank"
-                >GitHub</a
-              >
-              <a href="assets/st-gacha.png" target="_blank">Preview</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card show" data-category="Data Science">
-          <div class="card-image">
-            <img src="assets/game.jpg" alt="game" />
-          </div>
-          <div class="card-content">
-            <span class="tag">Data Science</span>
-            <h3>💰 Game Account Analytics</h3>
-            <p>
-              Data Analytics and Resource Optimization to manage 7 distinct
-              accounts with a total dataset of 750+ entries. Transition from an
-              "intuition-based" playstyle to a Data-Driven Strategy, ensuring
-              maximum combat efficiency while minimizing manual daily effort.
-            </p>
-            <div class="links">
-              <a
-                href="https://github.com/nikenyudha/game-account-analytics"
-                target="_blank"
-                >GitHub</a
-              >
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card show" data-category="data-science">
-          <div class="card-image">
-            <img
-              src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?q=80&w=800&auto=format&fit=crop"
-              alt="Credit"
-            />
-          </div>
-          <div class="card-content">
-            <span class="tag">Data Science</span>
-            <h3>💰 Credit Risk Prediction</h3>
-            <p>
-              Building predictive models to assess borrower default risk using
-              financial datasets.
-            </p>
-            <div class="links">
-              <a
-                href="https://github.com/nikenyudha/loan-data-analysis-and-credit-risk-prediction"
-                target="_blank"
-                >GitHub</a
-              >
-              <a
-                href="https://github.com/nikenyudha/loan-data-analysis-and-credit-risk-prediction/blob/main/loan-credit-risk-presentation.pdf"
-                target="_blank"
-                >Presentation</a
-              >
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card show" data-category="data-science">
-          <div class="card-image">
-            <img src="assets/cover-iris.jpg" alt="iris" />
-          </div>
-          <div class="card-content">
-            <span class="tag">Data Science</span>
-            <h3>💰 Iris Dataset Analysis</h3>
-            <p>
-              A comprehensive analysis of the Iris dataset, including data
-              cleaning, exploratory data analysis, and insights into the
-              relationships between different features and species.
-            </p>
-            <div class="links">
-              <a
-                href="https://github.com/nikenyudha/iris-dataset-analysis"
-                target="_blank"
-                >GitHub</a
-              >
-            </div>
-          </div>
-        </div>
+        
 
         <div class="project-card show" data-category="tableau">
           <div class="card-image">
-            <img src="assets/cover-whr.jpg" alt="Airbnb" />
+            <img src="assets/5.jpg" />
           </div>
           <div class="card-content">
-            <span class="tag">Tableau</span>
+            <!--<span class="tag">Tableau</span>-->
             <h3>🚀 World Happiness Report Analysis</h3>
             <p>
               World Happiness Report 2023 Analysis: A comprehensive Tableau
@@ -712,56 +560,7 @@
           </div>
         </div>
 
-        <div class="project-card show" data-category="data-science">
-          <div class="card-image">
-            <img src="assets/cover-airplane.jpg" alt="Credit" />
-          </div>
-          <div class="card-content">
-            <span class="tag">Data Science</span>
-            <h3>💰 Airplane Customer Segmentation</h3>
-            <p>
-              This project aims to analyze and segment airline customers to
-              understand their behavior and value. By identifying different
-              customer groups, the airline can develop targeted marketing
-              strategies, improve loyalty programs, and optimize resource
-              allocation and uses the LRFMC Model.
-            </p>
-            <div class="links">
-              <a
-                href="https://github.com/nikenyudha/airplane-customer-analysis"
-                target="_blank"
-                >GitHub</a
-              >
-              <a
-                href="https://github.com/nikenyudha/airplane-customer-analysis/blob/master/airplane-customer-loyalty-analysis-presentation.pdf"
-                target="_blank"
-                >Presentation</a
-              >
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card show" data-category="tableau">
-          <div class="card-image">
-            <img src="assets/cover-retail.jpg" alt="Retail" />
-          </div>
-          <div class="card-content">
-            <span class="tag">Tableau</span>
-            <h3>🛒 Retail Analytics Dashboard</h3>
-            <p>
-              Developed a comprehensive Tableau dashboard for a retail dataset,
-              analyzing sales performance, customer demographics, to drive
-              strategic business decisions.
-            </p>
-            <div class="links">
-              <a
-                href="https://public.tableau.com/app/profile/niken.larasati.winasih/viz/data_retail_viz_bynick/Dashboard1"
-                target="_blank"
-                >View Dashboard</a
-              >
-
-              <a href="assets/Dashboard -Retail.png" target="_blank">Preview</a>
-            </div>
+      
           </div>
         </div>
       </div>
